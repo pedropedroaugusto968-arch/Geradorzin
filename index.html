@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerador Space Sign</title>
+    <style>
+        body { background: #000; color: #a020f0; font-family: monospace; text-align: center; padding: 50px; }
+        .box { border: 2px solid #a020f0; padding: 20px; display: inline-block; border-radius: 10px; }
+        button { background: #a020f0; color: #fff; border: none; padding: 15px; cursor: pointer; font-weight: bold; border-radius: 5px; }
+        .key-display { font-size: 24px; color: #fff; margin: 20px; letter-spacing: 2px; border: 1px dashed #fff; padding: 10px; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>GERADOR VIP</h1>
+        <button onclick="gerar()">GERAR NOVA KEY</button>
+        <div id="result" class="key-display">---</div>
+        <p style="color: #666;">Copie a key e adicione na lista do index.html</p>
+    </div>
+
+    <script>
+        function gerar() {
+            // Gera uma key única tipo SPACE-A1B2C3D4
+            const k = "SPACE-" + Math.random().toString(36).substring(2, 10).toUpperCase();
+            document.getElementById('result').innerText = k;
+        }
+    </script>
+</body>
+</html>
